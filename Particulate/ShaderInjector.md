@@ -109,7 +109,11 @@ void main() {
 - 混合原始颜色和深度颜色
 
 ### 效果截图参考：
-![depth.png](depth.png)  
+<div style="width:100%; padding-top:54.74%; position:relative;">
+  <div style="position:absolute; top:0; left:0; width:100%; height:100%;">
+    <img src="https://github.com/user-attachments/assets/6277cad0-948f-44d4-911d-353abd361924" alt="depth" style="width:100%; height:100%; object-fit: contain;" />
+  </div>
+</div>
 （注：实际效果需在游戏中查看，图中为深度可视化效果）
 
 ---
